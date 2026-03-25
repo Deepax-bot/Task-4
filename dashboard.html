@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Dashboard - LearnHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">LearnHub</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="dropdown">
+                <a href="index.html#services">Services ▾</a>
+                <ul class="dropdown-content">
+                    <li><a href="#">Web Development</a></li>
+                    <li><a href="#">Python Programming</a></li>
+                    <li><a href="#">UI/UX Design</a></li>
+                    <li><a href="#">App Development</a></li>
+                    <li><a href="#">Data Science</a></li>
+                    <li><a href="#">Cloud Computing</a></li>
+                </ul>
+            </li>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="contact.html" class="contact-btn">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="dashboard-section">
+    <div class="dashboard-container">
+        <h2>Task Manager Dashboard</h2>
+        
+        <div class="dashboard-controls">
+            <input type="text" id="taskSearch" placeholder="Search tasks by name...">
+            <select id="taskFilter" title="Filter tasks">
+                <option value="all">All Tasks</option>
+                <option value="pending">Pending Only</option>
+                <option value="completed">Completed Only</option>
+            </select>
+        </div>
+
+        <form id="taskForm" class="task-form">
+            <input type="text" id="taskInput" placeholder="Add a new task (e.g., Finish Assignment)" required>
+            <button type="submit" class="submit-btn" style="width: auto; padding: 14px 25px;">Add Task</button>
+        </form>
+
+        <div id="taskList" class="task-list">
+            <!-- Tasks will be injected here via JavaScript -->
+        </div>
+    </div>
+</section>
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-column brand-section">
+            <h2 class="footer-logo">LearnHub</h2>
+            <p>Learn modern tech skills easily. Step-by-step guidance from experts.</p>
+            <div class="subscribe-box">
+                <input type="email" placeholder="Your Email Address">
+                <button class="subscribe-btn">Subscribe</button>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Menu</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Support</h3>
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Privacy & Cookies</a></li>
+                <li><a href="#">Legal</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Info</h3>
+            <p>123 Tech Lane, Innovation City, Cyprus</p>
+            <p>P: +0 (555) 123 45 67</p>
+            <p>E: info@learnhub.com</p>
+        </div>
+        <div class="footer-column">
+            <h3>Social Media</h3>
+            <ul class="social-links">
+                <li><a href="#"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+                <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                <li><a href="#"><i class="fab fa-youtube"></i> Youtube</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <hr class="footer-divider">
+        <p>© 2026 LearnHub. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

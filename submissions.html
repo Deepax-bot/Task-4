@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Submissions - LearnHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo">LearnHub</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="contact.html" class="contact-btn">Back to Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="services">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 30px;">Form Submissions</h2>
+        <div id="displayArea" class="services-container">
+            </div>
+    </div>
+</section>
+
+<script>
+    // Load stored data
+    let submissions = JSON.parse(localStorage.getItem("contacts")) || [];
+    let displayArea = document.getElementById("displayArea");
+
+    if (submissions.length === 0) {
+        displayArea.innerHTML = "<p style='text-align:center; width:100%;'>No submissions found.</p>";
+    } else {
+        submissions.forEach(item => {
+            // Reusing your existing .service-card style
+            displayArea.innerHTML += `
+                <div class="service-card">
+                    <h3>${item.name}</h3>
+                    <p><strong>Email:</strong> ${item.email}</p>
+                    <p style="margin-top:10px;">${item.message}</p>
+                </div>
+            `;
+        });
+    }
+</script>
+
+</body>
+</html>
